@@ -18,7 +18,7 @@ Nothing is merged; a person reviews it.
 Then open the **Actions** tab: `tests` fails, then `Grinlite` runs (about 2 to 3 minutes), and a pull request
 from `grinlite/fix-*` appears with the receipt. The run's trace and report are attached to the workflow run.
 
-To run it again, revert the fix-free state first (`git revert HEAD`, push, wait for green), then break again.
+To run it again: `git pull`, then `git revert --no-edit HEAD` and `git push` to get back to green, wait for `tests` to pass, then break again.
 
 ## Setup used here
 
