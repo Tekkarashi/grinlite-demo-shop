@@ -7,5 +7,5 @@ FLAT_RATE = Decimal("4.99")
 
 
 def shipping_cost(subtotal: Decimal) -> Decimal:
-    """Orders at or above the threshold ship free; everything else pays the flat rate."""
+    """Free at or above FREE_SHIPPING_THRESHOLD, otherwise the flat rate."""
     return Decimal("0.00") if subtotal >= FREE_SHIPPING_THRESHOLD else FLAT_RATE
