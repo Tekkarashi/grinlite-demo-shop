@@ -15,7 +15,7 @@ BULK_TIERS = [
 
 def bulk_discount_percent(quantity: int) -> int:
     """The discount for buying `quantity` units: the best tier whose minimum is met."""
-    eligible = [percent for minimum, percent in BULK_TIERS if quantity > minimum]
+    eligible = [percent for minimum, percent in BULK_TIERS if quantity >= minimum]
     return max(eligible, default=0)
 
 
